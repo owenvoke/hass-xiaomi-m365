@@ -22,7 +22,7 @@ test = [
     "bluetooth-auto-recovery==1.6.4",
     "bluetooth-data-tools==1.29.24",
     "dbus-fast==5.2.0",
-    "habluetooth==7.1.2",
+    "habluetooth==7.2.0",
     "serialx==1.14.0",
 ]
 
